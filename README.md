@@ -13,7 +13,7 @@ Running an object detection architecture on BDD100k dataset
      - pip install pandas
      - pip install matplotlib
 
-**NOTE** : We need to convert the multuple .json label files to a single .json lable file. This single json file will have the details of all the individual jsons. For the training and the evaluation, this single json format is used.
+**NOTE** : We need to convert the multiple .json label files to a single .json lable file. This single json file will have the details of all the individual jsons. For the training and the evaluation, this single json format is used.
 
 **Description of scripts:**
 
@@ -38,4 +38,5 @@ Running an object detection architecture on BDD100k dataset
   - Inputs needed : Training images and single training .json label file, validation images and single validation.json label file.
 
 **AssignmentReport.pdf** : Document briefly describing the details of the solution of this assignment.
+
 
